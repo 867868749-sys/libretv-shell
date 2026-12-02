@@ -1,0 +1,13 @@
+{
+  "name": "LibreTV 纯净版内置源（仅公开社区直播）",
+  "version": 1,
+  "_note": "发布版不内置第三方点播采集站；点播源请用户在 App 内自行添加或通过订阅链接导入。直播仅保留公开社区列表 iptv-org。",
+  "sources": [],
+  "liveSources": [
+    {
+      "name": "iptv-org 国内（公开社区）",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "epg": ""
+    }
+  ]
+}
